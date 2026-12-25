@@ -2,6 +2,16 @@
 
 このファイルは `Sebanne Animation Clip Start Delay` の変更履歴を管理します。
 
+## [Unreleased]
+
+### Added
+
+- `Tests/Editor/` に Seconds/Frames 変換・カーブ/イベントシフト・上書き防止・元 Clip 非破壊を検証する EditMode NUnit テストを追加
+
+### Changed
+
+- `package.json` に `"license": "MIT"` を明記し、`README.md` に GitHub リポジトリ URL を追記
+
 ## [0.1.3] - 2026-03-21
 
 ### Changed

@@ -30,6 +30,8 @@
 
 参考ページ (`VCC` 追加先ではありません): `https://sebanne1225.github.io/sebanne-listing/`
 
+GitHub リポジトリ: `https://github.com/sebanne1225/animation-clip-start-delay`
+
 ## 使い方
 
 1. Unity 上部メニューの `Tools/Sebanne/Animation Clip Start Delay` を開きます。
